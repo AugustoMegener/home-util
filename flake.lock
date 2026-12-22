@@ -51,11 +51,11 @@
         "walker": "walker"
       },
       "locked": {
-        "lastModified": 1797860478,
-        "narHash": "sha256-dGlZQ5aMsuBeVnsQ2flaguqCX5Mxccmnjm8TF/XDDXs=",
+        "lastModified": 1797958137,
+        "narHash": "sha256-4oJ4X3RkAjvsuVqMEHxs+zJQhnbEv3l8UhHp2Y7OpME=",
         "owner": "AugustoMegener",
         "repo": "comra-de",
-        "rev": "28c3580996510f56753e739784d7d491a1a6957c",
+        "rev": "b08ab1a7e535cf529db11d03a33d092b19147f95",
         "type": "github"
       },
       "original": {
@@ -96,11 +96,11 @@
         "nixpkgs": "nixpkgs_2"
       },
       "locked": {
-        "lastModified": 1797815796,
-        "narHash": "sha256-DVhh6FBWhNCP/NzgtHKktI8FXm163JDjpX1DCwShFcg=",
+        "lastModified": 1797947730,
+        "narHash": "sha256-k43TF/UcOVGea9bDjoanhevvhwjc2xe+JACCdN8cMys=",
         "owner": "nix-community",
         "repo": "home-manager",
-        "rev": "1292bd7ad19090ec8257dbbc5ad5eda19e065f0a",
+        "rev": "2bceff1495c3d01fd16f646361c7916b4c1a577c",
         "type": "github"
       },
       "original": {
