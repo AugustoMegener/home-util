@@ -52,11 +52,11 @@
         "walker": "walker"
       },
       "locked": {
-        "lastModified": 1798063374,
-        "narHash": "sha256-Sw+QQaP0fNFpHF7E1YlrK/U5bpu+mT67XAx2VrncfQU=",
+        "lastModified": 1798064416,
+        "narHash": "sha256-zWWKKxXNri8LiHcWVQNcNcdd1vzSBjSTdaEw+lsViw4=",
         "owner": "AugustoMegener",
         "repo": "comra-de",
-        "rev": "e0df4c7e1a70eeb74d936562c8d826961d1ab3ec",
+        "rev": "32ff3173c3d590a73291521c066543308df115e7",
         "type": "github"
       },
       "original": {
