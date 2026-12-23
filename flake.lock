@@ -48,14 +48,15 @@
         "nixpkgs": [
           "nixpkgs"
         ],
+        "shadows-plus-plus": "shadows-plus-plus",
         "walker": "walker"
       },
       "locked": {
-        "lastModified": 1798061282,
-        "narHash": "sha256-1iqNKyRkd+wHlIomHT0jV471piorWnUo8al9O05oA5A=",
+        "lastModified": 1798063374,
+        "narHash": "sha256-Sw+QQaP0fNFpHF7E1YlrK/U5bpu+mT67XAx2VrncfQU=",
         "owner": "AugustoMegener",
         "repo": "comra-de",
-        "rev": "ceaf1e4000fb03b071e1d5cec8f99018cd87c657",
+        "rev": "e0df4c7e1a70eeb74d936562c8d826961d1ab3ec",
         "type": "github"
       },
       "original": {
@@ -161,6 +162,23 @@
         "desktop": "desktop",
         "home-manager": "home-manager",
         "nixpkgs": "nixpkgs_3"
+      }
+    },
+    "shadows-plus-plus": {
+      "flake": false,
+      "locked": {
+        "lastModified": 1795367330,
+        "narHash": "sha256-JtBh78uvM8d96EtK+E9cHmS0VMsG6fETUfV6aXEzwpo=",
+        "owner": "ttoino",
+        "repo": "shadows-plus-plus",
+        "rev": "28cb817958f72362e2c718b2481ec70f67abd4ab",
+        "type": "github"
+      },
+      "original": {
+        "owner": "ttoino",
+        "repo": "shadows-plus-plus",
+        "rev": "28cb817958f72362e2c718b2481ec70f67abd4ab",
+        "type": "github"
       }
     },
     "systems": {
