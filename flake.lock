@@ -26,11 +26,11 @@
     "bolcshell": {
       "flake": false,
       "locked": {
-        "lastModified": 1797982676,
-        "narHash": "sha256-5I88E5kStMfP1jaOxYe3xWIWxm5IZ1P6MsnvVbYBH2E=",
+        "lastModified": 1798059269,
+        "narHash": "sha256-RmxTJXMzWHLcbEWdWz6Mkn5FA/rJkpQFiusZAEg6bg4=",
         "owner": "AugustoMegener",
         "repo": "bolcshell",
-        "rev": "a8a799ad65af3b7116bb4e1f3a91b0df0bba885a",
+        "rev": "dac6acedeca69c7ad09a79f126603f2a3115bf1a",
         "type": "github"
       },
       "original": {
@@ -51,11 +51,11 @@
         "walker": "walker"
       },
       "locked": {
-        "lastModified": 1797993136,
-        "narHash": "sha256-lYxBhPxZHwnZm86bLUUE70YUJg6i4OeTKkMFz4e4VsA=",
+        "lastModified": 1798061282,
+        "narHash": "sha256-1iqNKyRkd+wHlIomHT0jV471piorWnUo8al9O05oA5A=",
         "owner": "AugustoMegener",
         "repo": "comra-de",
-        "rev": "0b0402ef8f66442c34ad19c4fdaa8eabb427dd84",
+        "rev": "ceaf1e4000fb03b071e1d5cec8f99018cd87c657",
         "type": "github"
       },
       "original": {
@@ -96,11 +96,11 @@
         "nixpkgs": "nixpkgs_2"
       },
       "locked": {
-        "lastModified": 1797947730,
-        "narHash": "sha256-k43TF/UcOVGea9bDjoanhevvhwjc2xe+JACCdN8cMys=",
+        "lastModified": 1798047849,
+        "narHash": "sha256-2i31FPtlkkKcV4AMkHLDzn9FttfS43mB614vQ1CWMcY=",
         "owner": "nix-community",
         "repo": "home-manager",
-        "rev": "2bceff1495c3d01fd16f646361c7916b4c1a577c",
+        "rev": "ed41c13dd52700787c21d860c1a916e142d2bd44",
         "type": "github"
       },
       "original": {
