@@ -10,7 +10,7 @@
     };
   };
   outputs =
-    inputs@{ home-manager, nixpkgs, desktop, bolcheflow, ... }:
+    inputs@{ home-manager, nixpkgs, bolcheflow, ... }:
     let
       systems = [
         "x86_64-linux"
