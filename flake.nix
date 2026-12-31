@@ -3,12 +3,6 @@
     nixpkgs.url = "github:NixOS/nixpkgs/nixos-unstable";
     home-manager.url = "github:nix-community/home-manager/master";
 
-    desktop = {
-      url = "github:AugustoMegener/comra-de";
-      inputs.nixpkgs.follows = "nixpkgs";
-      inputs.home-manager.follows = "home-manager";
-    };
-
     bolcheflow = {
       url = "github:AugustoMegener/bolcheflow";
       inputs.nixpkgs.follows = "nixpkgs";
@@ -28,7 +22,6 @@
       homeModules.default = { pkgs, ... }: {
         imports = [ 
           ./programs
-          inputs.desktop.homeModules.default
           inputs.bolcheflow.homeModules.default
         ];
       };
@@ -43,7 +36,6 @@
 
             modules = [
               ./programs
-              inputs.desktop.homeModules.default
               inputs.bolcheflow.homeModules.default
             ];
           }
